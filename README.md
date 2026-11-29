@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <a href="https://hacs.xyz/docs/faq/custom_repositories/"><img alt="HACS custom repository" src="https://img.shields.io/badge/HACS-custom-41BDF5"></a>
+  <a href="https://my.home-assistant.io/redirect/marketplace_repository/?owner=olig89&repository=nuimo-control&category=integration"><img alt="Home Assistant Marketplace, custom repository" src="https://img.shields.io/badge/HA%20Marketplace-custom-41BDF5"></a>
   <a href="https://github.com/olig89/nuimo-control/releases"><img alt="Latest release" src="https://img.shields.io/github/v/release/olig89/nuimo-control?color=4F5B70"></a>
   <img alt="Home Assistant 2026.9 or later" src="https://img.shields.io/badge/Home%20Assistant-2026.9%2B-18BCF2">
   <a href="https://github.com/olig89/nuimo-control/actions/workflows/tests.yml"><img alt="Tests" src="https://github.com/olig89/nuimo-control/actions/workflows/tests.yml/badge.svg"></a>
@@ -25,7 +25,7 @@ What a gesture *does* belongs in an automation (or Button Blueprinter), not here
 
 ## Install
 
-HACS → Integrations → ⋮ → Custom repositories → add this repo as an Integration, download, restart. Home Assistant finds a Nuimo nearby by itself; or add it by Bluetooth address.
+[Open Nuimo Control in your Home Assistant Marketplace](https://my.home-assistant.io/redirect/marketplace_repository/?owner=olig89&repository=nuimo-control&category=integration) (before Home Assistant 2026.11: HACS → Integrations → ⋮ → Custom repositories → add this repo as an Integration), download, restart. Home Assistant finds a Nuimo nearby by itself; or add it by Bluetooth address.
 
 ## Show something
 
